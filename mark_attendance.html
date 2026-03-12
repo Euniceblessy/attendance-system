@@ -1,0 +1,21 @@
+<h2>Mark Attendance</h2>
+
+<form method="POST" action="/submit">
+
+{% for student in students %}
+
+<p>
+{{student.name}}
+
+<select name="{{student.id}}">
+<option value="Present">Present</option>
+<option value="Absent">Absent</option>
+</select>
+
+</p>
+
+{% endfor %}
+
+<button type="submit">Submit</button>
+
+</form>
